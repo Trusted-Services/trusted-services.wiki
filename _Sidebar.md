@@ -11,4 +11,5 @@
   * [OP-TEE SPMC v3.21 test results](https://github.com/Trusted-Services/trusted-services/wiki/OP-TEE-SPMC-v3.21-test-results)
   * [OP-TEE SPMC v3.22 test results](https://github.com/Trusted-Services/trusted-services/wiki/OP-TEE-SPMC-v3.22-test-results)
   * [OP-TEE SPMC v4.0 test results](https://github.com/Trusted-Services/trusted-services/wiki/OP-TEE-SPMC-v4.0-test-results)
+  * [OP-TEE SPMC v4.2 test results](https://github.com/Trusted-Services/trusted-services/wiki/OP-TEE-SPMC-v4.2-test-results)
 * [Public Videos And Presentations](https://github.com/Trusted-Services/trusted-services/wiki/Public-Videos-And-Presentations)
