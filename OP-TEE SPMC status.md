@@ -46,6 +46,13 @@ For the OP-TEE release specific testing and results please see the following pag
 * [OP-TEE 3.22 release](https://github.com/Trusted-Services/trusted-services/wiki/OP-TEE-SPMC-v3.22-test-results)
 * [OP-TEE 4.0 release](https://github.com/Trusted-Services/trusted-services/wiki/OP-TEE-SPMC-v4.0-test-results)
 * [OP-TEE 4.2 release](https://github.com/Trusted-Services/trusted-services/wiki/OP-TEE-SPMC-v4.2-test-results)
+* [OP-TEE 4.4 release](https://github.com/Trusted-Services/trusted-services/wiki/OP-TEE-SPMC-v4.4-test-results)
+
+# Important Changes of v4.4.0 release
+
+* Branch Target Identification (BTI) and Pointer Authentication (PAC) support added for S-EL0 Secure Partitions
+* Implemented FF-A VM availability message forwarding support to S-EL0 Secure Partitions
+* Improved FF-A compliance
 
 # Important Changes of v4.0.0 release
 
