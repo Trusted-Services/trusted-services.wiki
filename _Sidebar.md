@@ -1,6 +1,7 @@
 * [Home](https://github.com/Trusted-Services/trusted-services/wiki)
 * [Trusted Services documentation](https://trusted-services.readthedocs.io)
 * [Trusted Services test reports](https://github.com/Trusted-Services/trusted-services/wiki/Trusted-Services-test-reports)
+  * [v1.1.0](https://github.com/Trusted-Services/trusted-services/wiki/Trusted-Services-v1.1.0-test-report)
   * [v1.0.0](https://github.com/Trusted-Services/trusted-services/wiki/Trusted-Services-v1.0.0-test-report)
   * [v1.0.0-beta](https://github.com/Trusted-Services/trusted-services/wiki/Trusted-Services-v1.0.0-beta-test-report)
 * [Trusted Services Roadmap](https://github.com/Trusted-Services/trusted-services/wiki/Trusted-Services-Roadmap)
