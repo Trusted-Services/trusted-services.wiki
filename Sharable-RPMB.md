@@ -6,12 +6,12 @@ RPMB support on Arm is currently characterised by proprietary implementations wh
 For SoCs that support secure-world virtualization (S-EL2), platform integrators have greater flexibility to combine arbitrary sets of secure partitions in order to support firmware capabilities that meet product needs.  Where different secure partitions manage their own block-level storage, the ability to assign ownership of regions of RPMB allows secure partitions to be combined without awkward interdependencies. 
 
 Some examples of independent RPMB users could be:
-* Early stage boot loader - Anti-rollback counters
-* FWU Agent - Protected FWU metadata
-* OP-TEE - TEE internal secure storage
-* Trusty - Tamper proof storage
-* StMM - Block storage for UEFI variables
-* fTPM - For NV state
+* Early stage boot loader (Anti-rollback counters)
+* FWU Agent (Protected FWU metadata)
+* OP-TEE (TEE internal secure storage)
+* Trusty (Tamper proof storage)
+* StMM (Block storage for UEFI variables)
+* fTPM (For NV state)
 
 By decoupling ownership of RPMB from any particular TEE, platform integrators will have more flexibility to compose alternative firmware configurations to meet different product requirements.  In today's solutions, the coupling extends to the use of a TEE-specific transport for sending RPMB commands to the host kernel.  By standardizing on a common transport protocol, the need for TEE-specific RPMB command handling in the host kernel can be eliminated.  Thanks to a relatively new VIRTIO RPMB protocol, the even newer virtio-msg-ffa transport, together with extensions to Arm's FF-A standard, there is now the opportunity to build a standards-based solution that can offer the prospect of compatibility between a single kernel RPMB module and alternative senders of RPMB commands.
 
